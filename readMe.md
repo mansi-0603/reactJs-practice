@@ -1,3 +1,11 @@
+This is a reactJ practice project 
+By making it i am able to have my hands - on reactJs and these projects are made by me with some guidance by AI, yt notes and documentation online
+
+It contains projects from basic to intermediate.
+
+Thank You.
+
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.

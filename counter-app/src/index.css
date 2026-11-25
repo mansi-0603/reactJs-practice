@@ -16,7 +16,7 @@ body {
   background: #f3f4f6;
 }
 
-.container {
+.main-component {
   height: 100%;
   display: flex;
   justify-content: center;
@@ -62,12 +62,12 @@ body {
   transition: 0.2s ease;
 }
 
-.increase {
+.handleIncrease {
   background: #111827;
   color: white;
 }
 
-.decrease {
+.handleDecrease {
   background: #e5e7eb;
   color: #111827;
 }
@@ -80,7 +80,8 @@ body {
   transform: scale(0.95);
 }
 
-.reset {
+.buttons .handleReset {
+  width: auto;            /* naya */
   padding: 10px 20px;
   border: none;
   border-radius: 10px;
@@ -92,11 +93,11 @@ body {
   transition: 0.2s ease;
 }
 
-.reset:hover {
+.handleReset:hover {
   background: #dc2626;
   transform: translateY(-2px);
 }
 
-.reset:active {
+.handleReset:active {
   transform: scale(0.95);
 }
